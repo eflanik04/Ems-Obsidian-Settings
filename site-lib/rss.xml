@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Ems Obsidian Settings]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Ems Obsidian Settings</title><link></link></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Sat, 16 May 2026 02:09:49 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Sat, 16 May 2026 02:09:41 GMT</pubDate><ttl>60</ttl><dc:creator></dc:creator><item><title><![CDATA[Home]]></title><description><![CDATA[<a data-href="Column spacing" href="css-snippets/column-spacing.html" class="internal-link" target="_self" rel="noopener nofollow">Column spacing</a> (still trying to remember what the purpose of this is, so you dont need this one)<br>
+<a data-href="Fonts" href="css-snippets/fonts.html" class="internal-link" target="_self" rel="noopener nofollow">Fonts</a><br>
+<a data-href="Illusion Headings" href="css-snippets/illusion-headings.html" class="internal-link" target="_self" rel="noopener nofollow">Illusion Headings</a> (Style Choice)<br>
+<a data-href="Link Color" href="css-snippets/link-color.html" class="internal-link" target="_self" rel="noopener nofollow">Link Color</a><br><a data-href="Captions" href="templates/captions.html" class="internal-link" target="_self" rel="noopener nofollow">Captions</a><br>
+<a data-href="Columns" href="templates/columns.html" class="internal-link" target="_self" rel="noopener nofollow">Columns</a><br>
+<a data-href="Description Badge" href="templates/description-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Description Badge</a><br>
+<a data-href="Failure Badge" href="templates/failure-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Failure Badge</a><br>
+<a data-href="Important Badge" href="templates/important-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Important Badge</a><br>
+<a data-href="Info badge" href="templates/info-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Info badge</a><br>
+<a data-href="Pass Badge" href="templates/pass-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Pass Badge</a><br>
+<a data-href="Read Aloud Badge" href="templates/read-aloud-badge.html" class="internal-link" target="_self" rel="noopener nofollow">Read Aloud Badge</a><br>
+<a data-href="Link Image" href="templates/link-image.html" class="internal-link" target="_self" rel="noopener nofollow">Link Image</a><br>
+<a data-href="Notable Figure" href="templates/notable-figure.html" class="internal-link" target="_self" rel="noopener nofollow">Notable Figure</a><br>
+<a data-href="Race Template" href="templates/race-template.html" class="internal-link" target="_self" rel="noopener nofollow">Race Template</a><br>
+<a data-href="Spell" href="templates/spell.html" class="internal-link" target="_self" rel="noopener nofollow">Spell</a><br>
+<a data-href="Stat Table" href="templates/stat-table.html" class="internal-link" target="_self" rel="noopener nofollow">Stat Table</a>Badges
+Columns
+Emoji Toolbar
+Fantasy Statblocks
+Folder Notes
+Iconic
+Image Converter
+Style Settings
+Webpage HTML Export]]></description><link>home.html</link><guid isPermaLink="false">Home.md</guid><pubDate>Sat, 16 May 2026 02:04:39 GMT</pubDate></item><item><title><![CDATA[Column spacing]]></title><description><![CDATA[.callout[data-callout="infobox"] table tr:nth-child(2) td:first-child {
+text-align: center;
+font-weight: 700;
+}im working on trying to remember lol.]]></description><link>css-snippets/column-spacing.html</link><guid isPermaLink="false">CSS Snippets/Column spacing.md</guid><pubDate>Sat, 16 May 2026 01:57:16 GMT</pubDate></item><item><title><![CDATA[Fonts]]></title><description><![CDATA[/ =============================
+All-in-One Fonts Snippet
+Applies to Notes, UI, and Graph
+============================= // -------- Body / Notes -------- /
+div.markdown-preview-view,
+div.cm-content {
+font-family: 'Merriweather', serif !important;
+font-weight: 400 !important;
+font-size: 16px !important; / comfortable reading size /
+line-height: 1.6 !important;
+}/ -------- Headings -------- /
+div.markdown-preview-view h1,
+div.markdown-preview-view h2,
+div.markdown-preview-view h3,
+div.markdown-preview-view h4,
+div.markdown-preview-view h5,
+div.markdown-preview-view h6,
+div.view-header-title {
+font-family: 'Cormorant Garamond', serif !important;
+font-weight: 600 !important;
+}/ -------- Code -------- /
+code,
+div.markdown-preview-view code,
+pre,
+div.markdown-preview-view pre {
+font-family: 'Fira Code', monospace !important;
+font-size: 0.95em !important;
+}/ -------- Blockquotes -------- /
+blockquote,
+div.markdown-preview-view blockquote {
+font-family: 'Merriweather', serif !important;
+font-style: italic !important;
+}/ -------- Tables -------- /
+table,
+div.markdown-preview-view table {
+font-family: 'Merriweather', serif !important;
+}/ -------- Comments, Footnotes, Aside -------- /
+.cm-s-obsidian .cm-comment,
+div.markdown-preview-view sup,
+div.markdown-preview-view sub {
+font-family: 'Merriweather', serif !important;
+}/ -------- UI Elements -------- /
+body,
+div.app-container,
+div.workspace,
+div.workspace-leaf,
+div.workspace-split,
+div.view-header,
+div.view-content,
+div.nav-folder-title-content,
+div.nav-file-title-content,
+div.cm-s-obsidian,
+div.popover-content,
+div.modal-content,
+div.status-bar,
+button,
+div.tab-header-content,
+div.tab-content {
+font-family: 'Merriweather', serif !important;
+font-weight: 400 !important;
+}/ -------- Graph View -------- /
+div.graph-canvas svg text {
+font-family: 'Merriweather', serif !important;
+font-size: 12px !important; / adjust for readability /
+}div.graph-canvas svg text.current-node {
+font-family: 'Merriweather', serif !important;
+font-weight: 600 !important;
+}div.graph-canvas svg text.tag,
+div.graph-canvas svg text.attachment {
+font-family: 'Cormorant Garamond', serif !important;
+}/ -------- Optional UI tweaks -------- /
+/ Slightly smaller font for sidebars to save space /
+div.nav-folder-title-content,
+div.nav-file-title-content,
+div.cm-s-obsidian .cm-gutter {
+font-size: 14px !important;
+}Changes the font style]]></description><link>css-snippets/fonts.html</link><guid isPermaLink="false">CSS Snippets/Fonts.md</guid><pubDate>Sat, 16 May 2026 01:57:00 GMT</pubDate></item><item><title><![CDATA[Illusion Headings]]></title><description><![CDATA[/ =========================================
+Eberron Illusion Block Headers
+Corrected: block background fixed
+Preview + Live Edit
+========================================= // ---- Customize colors here ---- /
+:root {
+--ill-h1-bg: <a href=".?query=tag:0E1A2B" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#0E1A2B">#0E1A2B</a>; / deep arcane blue /<br>
+--ill-h1-accent: <a href=".?query=tag:6DC5FF" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#6DC5FF">#6DC5FF</a>;<br> --ill-h2-bg: <a href=".?query=tag:1A132B" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#1A132B">#1A132B</a>; / void violet /<br>
+--ill-h2-accent: <a href=".?query=tag:A783FF" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#A783FF">#A783FF</a>;<br> --ill-h3-bg: <a href=".?query=tag:230F2E" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#230F2E">#230F2E</a>; / purple shadow /<br>
+--ill-h3-accent: <a href=".?query=tag:C06FFF" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#C06FFF">#C06FFF</a>;<br> --ill-h4-bg: <a href=".?query=tag:2D2410" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#2D2410">#2D2410</a>; / gold dusk /<br>
+--ill-h4-accent: <a href=".?query=tag:E9C46A" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#E9C46A">#E9C46A</a>;<br> --ill-h5-bg: <a href=".?query=tag:1D2125" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#1D2125">#1D2125</a>; / steel grey /<br>
+--ill-h5-accent: <a href=".?query=tag:C9D1D9" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#C9D1D9">#C9D1D9</a>; --ill-h6-bg: #111314; / dark iron /<br>
+--ill-h6-accent: <a href=".?query=tag:7A7F87" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#7A7F87">#7A7F87</a>; --ill-padding: 14px 16px;
+--ill-radius: 10px;
+--ill-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}/ ======================================
+Shared block style for preview + editor
+====================================== /
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.cm-header-1,
+.cm-header-2,
+.cm-header-3,
+.cm-header-4,
+.cm-header-5,
+.cm-header-6 {
+position: relative;
+padding: var(--ill-padding);
+border-radius: var(--ill-radius);
+color: white !important;
+margin-top: 1.4em !important;
+margin-bottom: 0.8em !important;
+box-shadow: var(--ill-shadow);
+border-left: 6px solid transparent;
+display: block;
+z-index: 1;
+background-color: inherit; / fallback /
+background-clip: padding-box;
+}/ Force the background to your custom colors /
+.markdown-preview-view h1 { background-color: var(--ill-h1-bg) !important; }
+.markdown-preview-view h2 { background-color: var(--ill-h2-bg) !important; }
+.markdown-preview-view h3 { background-color: var(--ill-h3-bg) !important; }
+.markdown-preview-view h4 { background-color: var(--ill-h4-bg) !important; }
+.markdown-preview-view h5 { background-color: var(--ill-h5-bg) !important; }
+.markdown-preview-view h6 { background-color: var(--ill-h6-bg) !important; }.cm-header-1 { background-color: var(--ill-h1-bg) !important; }
+.cm-header-2 { background-color: var(--ill-h2-bg) !important; }
+.cm-header-3 { background-color: var(--ill-h3-bg) !important; }
+.cm-header-4 { background-color: var(--ill-h4-bg) !important; }
+.cm-header-5 { background-color: var(--ill-h5-bg) !important; }
+.cm-header-6 { background-color: var(--ill-h6-bg) !important; }/ Left accent bar /
+.markdown-preview-view h1::before,
+.markdown-preview-view h2::before,
+.markdown-preview-view h3::before,
+.markdown-preview-view h4::before,
+.markdown-preview-view h5::before,
+.markdown-preview-view h6::before,
+.cm-header-1::before,
+.cm-header-2::before,
+.cm-header-3::before,
+.cm-header-4::before,
+.cm-header-5::before,
+.cm-header-6::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 6px;
+height: 100%;
+border-radius: 6px 0 0 6px;
+z-index: 2;
+}/ Individual accent bar colors /
+.markdown-preview-view h1::before, .cm-header-1::before { background-color: var(--ill-h1-accent) !important; border-left-color: var(--ill-h1-accent) !important; }
+.markdown-preview-view h2::before, .cm-header-2::before { background-color: var(--ill-h2-accent) !important; border-left-color: var(--ill-h2-accent) !important; }
+.markdown-preview-view h3::before, .cm-header-3::before { background-color: var(--ill-h3-accent) !important; border-left-color: var(--ill-h3-accent) !important; }
+.markdown-preview-view h4::before, .cm-header-4::before { background-color: var(--ill-h4-accent) !important; border-left-color: var(--ill-h4-accent) !important; }
+.markdown-preview-view h5::before, .cm-header-5::before { background-color: var(--ill-h5-accent) !important; border-left-color: var(--ill-h5-accent) !important; }
+.markdown-preview-view h6::before, .cm-header-6::before { background-color: var(--ill-h6-accent) !important; border-left-color: var(--ill-h6-accent) !important; }changes the style of headings to look like the above]]></description><link>css-snippets/illusion-headings.html</link><guid isPermaLink="false">CSS Snippets/Illusion Headings.md</guid><pubDate>Sat, 16 May 2026 01:56:45 GMT</pubDate></item><item><title><![CDATA[Link Color]]></title><description><![CDATA[.markdown-preview-view a.internal-link:not(.is-unresolved) {
+color: <a href=".?query=tag:A9C9E5" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#A9C9E5">#A9C9E5</a> !important;
+}<br>changes the colors of wikilinks like <a data-tooltip-position="top" aria-label="Link Color" data-href="Link Color" href="css-snippets/link-color.html" class="internal-link" target="_self" rel="noopener nofollow">This</a>]]></description><link>css-snippets/link-color.html</link><guid isPermaLink="false">CSS Snippets/Link Color.md</guid><pubDate>Sat, 16 May 2026 01:56:19 GMT</pubDate></item><item><title><![CDATA[Race Template]]></title><description><![CDATA[Col
+small blurb
+<img alt="example image.jpg" src="example-image.jpg" target="_self"> An originappearancepersonalityany notable figures]]></description><link>templates/race-template.html</link><guid isPermaLink="false">Templates/Race Template.md</guid><pubDate>Sat, 16 May 2026 01:55:11 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Notable Figure]]></title><description><![CDATA[Infobox <img alt="example image.jpg" src="example-image.jpg" target="_self"> small descriptionActivities: this is an activityPersonality: this is a personality]]></description><link>templates/notable-figure.html</link><guid isPermaLink="false">Templates/Notable Figure.md</guid><pubDate>Sat, 16 May 2026 01:45:44 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Link Image]]></title><description><![CDATA[<a data-tooltip-position="top" aria-label="https://www.youtube.com/watch?v=dQw4w9WgXcQ&amp;list=RDdQw4w9WgXcQ&amp;start_radio=1&amp;pp=ygUJcmljayByb2xsoAcB" rel="noopener nofollow" class="external-link is-unresolved" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&amp;list=RDdQw4w9WgXcQ&amp;start_radio=1&amp;pp=ygUJcmljayByb2xsoAcB" target="_self"><span alt="example image.jpg" src="example-image.jpg" class="internal-embed media-embed image-embed is-loaded" target="_self"></span></a><img alt="example image.jpg" src="example-image.jpg" target="_self">]]></description><link>templates/link-image.html</link><guid isPermaLink="false">Templates/Link Image.md</guid><pubDate>Sat, 16 May 2026 01:45:14 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Captions]]></title><description><![CDATA[check web for inputs
+<img alt="example image.jpg" src="example-image.jpg" target="_self">
+Caption text here
+]]></description><link>templates/captions.html</link><guid isPermaLink="false">Templates/Captions.md</guid><pubDate>Sat, 16 May 2026 01:43:10 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[example image]]></title><description><![CDATA[<img src="example-image.jpg" target="_self">]]></description><link>example-image.html</link><guid isPermaLink="false">example image.jpg</guid><pubDate>Sat, 16 May 2026 01:42:47 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Spell]]></title><description><![CDATA[V S M (a drop of blood)
+Range 30ft
+Concentration, up to 1 minute (10 rounds)3 creatures of your choice you can see in range make CHA saving throw. Target 1 additional creature for upcast
+Fail
+Target subtracts 1d4 from future attack/saves
+Pass
+NothingUp to three creatures of your choice that you can see within range must each make a Charisma saving throw. Whenever a target that fails this save makes an attack roll or a saving throw before the spell ends, the target must subtract&nbsp;1d4&nbsp;from the attack roll or save.Using a Higher-Level Spell Slot.&nbsp;You can target one additional creature for each spell slot level above 1.]]></description><link>templates/spell.html</link><guid isPermaLink="false">Templates/Spell.md</guid><pubDate>Fri, 24 Apr 2026 20:40:13 GMT</pubDate></item><item><title><![CDATA[Pass Badge]]></title><description><![CDATA[Pass
+Nothing]]></description><link>templates/pass-badge.html</link><guid isPermaLink="false">Templates/Pass Badge.md</guid><pubDate>Fri, 24 Apr 2026 20:39:11 GMT</pubDate></item><item><title><![CDATA[Description Badge]]></title><description><![CDATA[Description]]></description><link>templates/description-badge.html</link><guid isPermaLink="false">Templates/Description Badge.md</guid><pubDate>Tue, 24 Mar 2026 22:58:11 GMT</pubDate></item><item><title><![CDATA[Info badge]]></title><description><![CDATA[Fact]]></description><link>templates/info-badge.html</link><guid isPermaLink="false">Templates/Info badge.md</guid><pubDate>Fri, 12 Dec 2025 03:22:22 GMT</pubDate></item><item><title><![CDATA[Stat Table]]></title><description><![CDATA[Infobox ]]></description><link>templates/stat-table.html</link><guid isPermaLink="false">Templates/Stat Table.md</guid><pubDate>Wed, 26 Nov 2025 23:22:11 GMT</pubDate></item><item><title><![CDATA[Columns]]></title><description><![CDATA[Col
+This is a Column
+No THIS is a column!
+]]></description><link>templates/columns.html</link><guid isPermaLink="false">Templates/Columns.md</guid><pubDate>Tue, 25 Nov 2025 04:13:49 GMT</pubDate></item><item><title><![CDATA[Read Aloud Badge]]></title><description><![CDATA[Read Aloud
+"Girl Speak your mind"]]></description><link>templates/read-aloud-badge.html</link><guid isPermaLink="false">Templates/Read Aloud Badge.md</guid><pubDate>Tue, 25 Nov 2025 00:34:29 GMT</pubDate></item><item><title><![CDATA[Important Badge]]></title><description><![CDATA[Pls Read Me]]></description><link>templates/important-badge.html</link><guid isPermaLink="false">Templates/Important Badge.md</guid><pubDate>Tue, 25 Nov 2025 00:32:20 GMT</pubDate></item><item><title><![CDATA[Failure Badge]]></title><description><![CDATA[Fail
+You.... are stupid]]></description><link>templates/failure-badge.html</link><guid isPermaLink="false">Templates/Failure Badge.md</guid><pubDate>Tue, 25 Nov 2025 00:31:38 GMT</pubDate></item></channel></rss>
